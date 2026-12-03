@@ -36,6 +36,34 @@ commons-adoption branch and explicit-ref/tag-disabled publication rules.
 <!-- BEGIN SUITE IMPACT -->
 ## Suite impact
 
+### Evidence-first testing and debugging
+
+A passing fixture does not prove the user's app is fixed. Verify the loaded
+artifact and actual output separately from the on-disk build. On the first
+real/test disagreement, stop speculative fixes: choose one bounded read-only
+probe of the failing operation, compare relevant environment/timing/geometry,
+then make the observed condition a focused regression. Verify its expected
+pre-fix failure and assert the required persisted/visual/integration result,
+not just a marker, status message or the existence of output. Preparation
+errors and skipped visual checks are not successful capture or acceptance.
+
+Iterate with targeted checks and fast bundling; run required final gates once
+for the last affected inputs. When tests cannot prove the real outcome, request
+one bounded user re-check and inspect its new result read-only before declaring
+success. Correlate/redact bounded diagnostics and export them before reload
+clears an in-memory buffer; remove them or obtain permission to retain them.
+
+Use an existing isolated app harness with temporary user data and synthetic
+fixtures when needed. Verify its runtime/artifact, record test-only flags and
+skips, and clean up only owned processes/temp paths. Never automate regressions
+in a real vault/profile or import private sessions. This does not require new
+harnesses, installs or app tests for documentation-only work. The worked
+Obsidian procedure is in the commons guide noted below; global personal rules
+apply the same evidence-first workflow to non-Obsidian projects.
+
+See `docs/testing.md` in the obsidian-commons checkout
+when investigating a real/test mismatch; do not preload unrelated guides.
+
 Before and after source or contract changes, run
 `node ../obsidian-commons/scripts/inventory.mjs impact`. Read only the listed required contract peers and
 same-surface symmetry candidates; do not scan every sibling repository. Run
