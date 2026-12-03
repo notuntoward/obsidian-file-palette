@@ -34,6 +34,7 @@ Local adoption uses file:../obsidian-commons; obey the library's existing
 commons-adoption branch and explicit-ref/tag-disabled publication rules.
 
 <!-- BEGIN SUITE IMPACT -->
+
 ## Suite impact
 
 ### Evidence-first testing and debugging
