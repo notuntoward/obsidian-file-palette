@@ -87,16 +87,9 @@ dry-run; add `--apply` only to approve/update eligible bot PRs and synchronized
 rule dependencies. `maintain` implicitly adds commons for any Obsidian review
 target; positional `all` selects the entire inventory.
 <!-- END SUITE IMPACT -->
-Before and after source or contract changes, run
-`node ../obsidian-commons/scripts/inventory.mjs impact`. Read only the listed
-required contract peers and same-surface symmetry candidates; do not scan every
-sibling repository. Run their configured checks only when the report or changed
-contract requires them.
 
 `file:../obsidian-commons` is valid local build input because esbuild bundles
-imported commons source into `main.js`. Before source release, pin an immutable
-commons tag/commit and pass
-`node ../obsidian-commons/scripts/inventory.mjs release-check`.
+imported commons source into `main.js`.
 
 ## Tooling
 
