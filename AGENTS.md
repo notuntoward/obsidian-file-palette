@@ -65,6 +65,13 @@ apply the same evidence-first workflow to non-Obsidian projects.
 See `docs/testing.md` in the obsidian-commons checkout
 when investigating a real/test mismatch; do not preload unrelated guides.
 
+### Link format stewardship
+
+For new or changed link/embed formats, add representative executable examples
+to `src/links/formats.json` in commons and use `commons/links` for shared syntax
+and path rewriting. Follow `docs/LINK-FORMATS.md` there; review remains necessary
+for formats and parsers outside the documented automated guard.
+
 Before and after source or contract changes, run
 `node ../obsidian-commons/scripts/inventory.mjs impact`. Read only the listed required contract peers and
 same-surface symmetry candidates; do not scan every sibling repository. Run
